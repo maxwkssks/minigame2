@@ -1,0 +1,96 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎮 MiniFun — 미니게임 허브</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="assets/img/logo.png" alt="MiniFun 로고" class="logo" />
+        <span>MiniFun — 미니게임 허브</span>
+      </div>
+      <nav class="menu">
+        <a href="#games">게임 목록</a>
+        <a href="#about">소개</a>
+        <a href="#help">도움말</a>
+      </nav>
+    </div>
+  </header> 
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>웹에서 즐기는 <span class="accent">미니게임</span> 모음</h1>
+        <p>설치 없이 바로 플레이하세요. 점수는 브라우저에 저장되며, 나중에 이어서 즐길 수 있어요.</p>
+        <a class="btn" href="#games">게임 시작</a>
+      </div>
+    </section>
+
+    <section id="games" class="grid">
+      <article class="card">
+        <img src="assets/img/match.jpg" alt="짝 맞추기 썸네일" />
+        <div class="body">
+          <h3>짝 맞추기</h3>
+          <p>같은 카드를 찾아 시간을 이겨보세요!</p>
+          <a class="btn ghost" href="games/match.html">플레이</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/rps.jpg" alt="가위바위보 썸네일" />
+        <div class="body">
+          <h3>봇과 가위바위보</h3>
+          <p>운과 심리전으로 봇을 이겨 연승을 노리세요.</p>
+          <a class="btn ghost" href="games/rps.html">플레이</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/click.jpg" alt="떨어지는 물건 클릭 썸네일" />
+        <div class="body">
+          <h3>떨어지는 물건 클릭</h3>
+          <p>정답만 클릭! 오답은 점수가 깎여요.</p>
+          <a class="btn ghost" href="games/clickgame.html">플레이</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/tetris.jpg" alt="테트리스 썸네일" />
+        <div class="body">
+          <h3>테트리스</h3>
+          <p>클래식 블록 게임으로 라인을 지워보세요.</p>
+          <a class="btn ghost" href="games/tetris.html">플레이</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <h2>소개</h2>
+      <p>MiniFun은 학습용/시연용으로 제작된 간단한 미니게임 모음 사이트입니다. 모든 데이터는 로컬 스토리지에 저장됩니다.</p>
+    </section>
+
+    <section id="help" class="help">
+      <h2>도움말</h2>
+      <ul>
+        <li>브라우저는 Chrome/Edge/Firefox를 권장합니다.</li>
+        <li>문제가 생기면 새로고침(F5) 또는 캐시 삭제 후 다시 시도하세요.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 MiniFun. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <audio id="snd-click" src="assets/sound/click.wav" preload="auto"></audio>
+  <script src="js/main.js"></script>
+</body>
+</html>
